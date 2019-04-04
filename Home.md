@@ -1,1 +1,1 @@
-Welcome to the PlayerVaults wiki!
+* To get help with commands, visit the [**Commands And Permissions**](https://github.com/Muqsit/PlayerVaults/wiki/Commands-And-Permissions) page.<br>
