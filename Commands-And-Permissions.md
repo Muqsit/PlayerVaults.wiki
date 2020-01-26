@@ -13,4 +13,4 @@ permissions:
 ```
 Any player with the permission `vip.player` will now have access to the first 30 vaults.
 And yes, you can configure multiple _permission -> vaults_ mapping.
-Don't forget to set `enable` to true in `permission-grouping.yml`.
+Don't forget to set `enable` to `true` in `permission-grouping.yml`.
